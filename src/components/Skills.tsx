@@ -140,20 +140,21 @@ export default function Skills() {
             />
           </a>
           <a
-            href="https://leetcode.com/akb898"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="card profile-card"
-          >
-            <span className="profile-stat__site">LeetCode</span>
-            <Image
-              src="https:/leetcode.card.workers.dev/akbx898?theme=default&font=baloo&extension=null"
-              alt="LeetCode stats for akb898"
-              width={400}
-              height={200}
-              className="profile-card__img"
-            />!
-          </a>
+  href="https://leetcode.com/akb898"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="card profile-card"
+>
+  <span className="profile-stat__site">LeetCode</span>
+  <Image
+    src="https://leetcode.card.workers.dev/akb898?theme=default&font=baloo&extension=null"
+    alt="LeetCode stats for akb898"
+    width={400}
+    height={200}
+    className="profile-card__img"
+    unoptimized
+  />
+</a>
         </div>
       </div>
     </section>
