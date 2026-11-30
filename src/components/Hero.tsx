@@ -9,7 +9,7 @@ const RESUME_URL =
 
 const stats = [
   { value: '800+', label: 'DSA problems solved' },
-  { value: '50+', label: 'traders on Trade915' },
+  { value: '1300+', label: 'Users on Products developed' },
   { value: '2', label: 'live SaaS products' },
 ]
 
@@ -49,7 +49,7 @@ export default function Hero() {
           </p>
 
           <p className="hero__sub">
-            By day I build HTML5 slot games with TypeScript and PixiJS. Before that, I shipped
+            By day I build Casino Games with TypeScript and PixiJS. Before that, I shipped
             full-stack products like Sellary and Trade915.
           </p>
 
@@ -98,7 +98,7 @@ export default function Hero() {
               ))}
             </ul>
           </div>
-          <span className="float-chip float-chip--a" aria-hidden="true">🎮 HTML5 games</span>
+          <span className="float-chip float-chip--a" aria-hidden="true"🎰 Casino Games</span>
           <span className="float-chip float-chip--b" aria-hidden="true">🚀 SaaS builder</span>
         </div>
       </div>
