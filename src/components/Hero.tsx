@@ -98,7 +98,7 @@ export default function Hero() {
               ))}
             </ul>
           </div>
-          <span className="float-chip float-chip--a" aria-hidden="true"🎰 Casino Games</span>
+          <span className="float-chip float-chip--a" aria-hidden="true">🎰 Casino Games</span>
           <span className="float-chip float-chip--b" aria-hidden="true">🚀 SaaS builder</span>
         </div>
       </div>
