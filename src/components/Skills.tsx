@@ -147,12 +147,12 @@ export default function Skills() {
           >
             <span className="profile-stat__site">LeetCode</span>
             <Image
-              src="https://leetcode-stats.vercel.app/api?username=akb898&theme=Light"
+              src="https:/leetcode.card.workers.dev/akbx898?theme=default&font=baloo&extension=null"
               alt="LeetCode stats for akb898"
               width={400}
               height={200}
               className="profile-card__img"
-            />
+            />!
           </a>
         </div>
       </div>
