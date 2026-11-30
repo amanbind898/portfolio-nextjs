@@ -5,7 +5,7 @@ import { useEffect } from 'react'
 import { ArrowRight, FileText, MapPin } from 'lucide-react'
 
 const RESUME_URL =
-  'https://drive.google.com/file/d/1-mtGBDUf57OxGE67i1RBZjJeMMJup9vB/view?usp=sharing'
+  'https://drive.google.com/drive/u/0/folders/1O4BlKp1GXs3m_WMa_coF_F-1D8ohTQp_'
 
 const stats = [
   { value: '800+', label: 'DSA problems solved' },
