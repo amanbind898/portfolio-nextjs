@@ -45,6 +45,27 @@ textarea:focus {
 	outline: 0
 }
 
+:focus-visible {
+	outline: 3px solid #7a6ff3 !important;
+	outline-offset: 3px;
+}
+
+.skip-link {
+	position: fixed;
+	top: 1.2rem;
+	left: 1.2rem;
+	z-index: 9999;
+	transform: translateY(-150%);
+	padding: 1rem 1.4rem;
+	border-radius: 0.8rem;
+	background: #0d0a25;
+	color: #fff;
+	font-size: 1.4rem;
+	font-weight: 700;
+}
+
+.skip-link:focus { transform: translateY(0); }
+
 button {
 	cursor: pointer;
 	border: none

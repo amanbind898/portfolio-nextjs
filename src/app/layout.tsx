@@ -148,6 +148,7 @@ export default function RootLayout({
         <link rel="canonical" href="https://amanbind.vercel.app" />
       </head>
       <body>
+        <a className="skip-link" href="#main">Skip to content</a>
         {children}
       </body>
     </html>

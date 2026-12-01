@@ -9,20 +9,23 @@ import YouTube from '@/components/YouTube'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
 import Preloader from '@/components/Preloader'
+import Collaboration from '@/components/Collaboration'
 
 export default function Home() {
   return (
     <>
       <Preloader />
       <Header />
-      <Hero />
-  
-      <About />
-      <Skills />
-      <Experience />
-      <Projects />
-      <YouTube />
-      <Contact />
+      <main id="main">
+        <Hero />
+        <About />
+        <Skills />
+        <Experience />
+        <Collaboration />
+        <Projects />
+        <YouTube />
+        <Contact />
+      </main>
       <Footer />
     </>
   );

@@ -56,19 +56,19 @@ export default function Header() {
               <Link className="header-link" href="/">Home</Link>
             </li>
             <li className="header-link-wrapper">
-              <a className="header-link" href="#about">Profile</a>
+              <Link className="header-link" href="/#about">Profile</Link>
             </li>
             <li className="header-link-wrapper">
-              <a className="header-link" href="#projects">Projects</a>
+              <Link className="header-link" href="/#projects">Projects</Link>
             </li>
             <li className="header-link-wrapper">
-              <a className="header-link" href="#experience">Experience</a>
+              <Link className="header-link" href="/#experience">Experience</Link>
             </li>
             <li className="header-link-wrapper">
-              <a className="header-link" href="#contact">Contact</a>
+              <Link className="header-link" href="/#contact">Contact</Link>
             </li>
             <li className="header-link-wrapper">
-              <a className="header-link" href="#youtube">YouTube</a>
+              <Link className="header-link" href="/#youtube">YouTube</Link>
             </li>
             <li className="header-link-wrapper">
               <a className="header-link" href="https://github.com/amanbind898" target="_blank" rel="noopener noreferrer">
@@ -106,19 +106,19 @@ export default function Header() {
               <Link href="/" onClick={closeMenu}>Home</Link>
             </li>
             <li className="header__sm-menu-link">
-              <a href="#about" onClick={closeMenu}>About</a>
+              <Link href="/#about" onClick={closeMenu}>About</Link>
             </li>
             <li className="header__sm-menu-link">
-              <a href="#projects" onClick={closeMenu}>Projects</a>
+              <Link href="/#projects" onClick={closeMenu}>Projects</Link>
             </li>
             <li className="header__sm-menu-link">
-              <a href="#experience" onClick={closeMenu}>Experience</a>
+              <Link href="/#experience" onClick={closeMenu}>Experience</Link>
             </li>
             <li className="header__sm-menu-link">
-              <a href="#contact" onClick={closeMenu}>Contact</a>
+              <Link href="/#contact" onClick={closeMenu}>Contact</Link>
             </li>
             <li className="header__sm-menu-link">
-              <a href="#youtube" onClick={closeMenu}>YouTube</a>
+              <Link href="/#youtube" onClick={closeMenu}>YouTube</Link>
             </li>
             <li className="header__sm-menu-link">
               <a href="https://github.com/amanbind898" target="_blank" rel="noopener noreferrer" onClick={closeMenu}>GitHub</a>

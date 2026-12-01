@@ -1,4 +1,5 @@
 import { FileText, GraduationCap } from 'lucide-react'
+import Image from 'next/image'
 import SectionHeading from '@/components/ui/SectionHeading'
 
 const RESUME_URL =
@@ -45,6 +46,12 @@ export default function About() {
               Outside work, I solve DSA problems (800+ across platforms) and contribute to open
               source.
             </p>
+            <p className="about-highlight">
+              <strong>Technical collaboration:</strong> I worked with the Prisma team to evaluate
+              their unified cloud platform through AI-assisted infrastructure deployment on
+              Sellary, contributing actionable feedback publicly acknowledged by Prisma&apos;s
+              leadership.
+            </p>
             <a
               href={RESUME_URL}
               target="_blank"
@@ -63,7 +70,18 @@ export default function About() {
               {education.map((item) => (
                 <li key={item.period} className="timeline-list__item">
                   <span className="timeline-list__period">{item.period}</span>
-                  <p className="timeline-list__title">{item.title}</p>
+                  <div className="timeline-list__heading">
+                    {item.period === '2022 – 2026' && (
+                      <Image
+                        src="/assets/iiit-bhagalpur.png"
+                        alt="IIIT Bhagalpur logo"
+                        width={52}
+                        height={52}
+                        className="timeline-list__logo"
+                      />
+                    )}
+                    <p className="timeline-list__title">{item.title}</p>
+                  </div>
                   <p className="timeline-list__detail">{item.detail}</p>
                 </li>
               ))}

@@ -12,6 +12,9 @@
 
 # testing
 /coverage
+/majestic-check-*/
+/.visual-profile/
+/*-check.png
 
 # next.js
 /.next/

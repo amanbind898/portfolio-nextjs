@@ -1,4 +1,5 @@
 import { Briefcase } from 'lucide-react'
+import Image from 'next/image'
 import SectionHeading from '@/components/ui/SectionHeading'
 
 const roles = [
@@ -42,9 +43,18 @@ export default function Experience() {
               </span>
               <div className="card xp__card">
                 <div className="xp__top">
-                  <h3 className="xp__role">
-                    {item.role} <span className="xp__company">· {item.company}</span>
-                  </h3>
+                  <div className="xp__identity">
+                    <Image
+                      src="/assets/ig-logo.svg"
+                      alt="Ingenuity Gaming"
+                      width={150}
+                      height={39}
+                      className="xp__company-logo"
+                    />
+                    <h3 className="xp__role">
+                      {item.role} <span className="xp__company">· {item.company}</span>
+                    </h3>
+                  </div>
                   <span className="xp__period">{item.period}</span>
                 </div>
                 <ul className="xp__points">
